@@ -1,0 +1,23 @@
+app:
+  name: Indian Quantitative Research Platform
+  environment: development
+  timezone: Asia/Kolkata
+  log_level: INFO
+
+market:
+  exchange: NSE
+  data_mode: simulated
+  supported_segments:
+    - equity_fo
+    - index
+
+trading:
+  execution_mode: paper
+  live_execution_enabled: false
+  initial_capital_inr: 50000
+  strategies:
+    - swing
+    - intraday
+
+dashboard:
+  framework: streamlit

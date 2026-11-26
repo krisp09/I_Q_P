@@ -1,0 +1,20 @@
+strategies:
+  swing:
+    enabled: true
+    timeframe: 1d
+    confirmation_timeframes:
+      - 1w
+      - 4h
+  intraday:
+    enabled: true
+    timeframe: 5m
+    confirmation_timeframes:
+      - 15m
+      - 1h
+
+signals:
+  allowed_directions:
+    - bullish_ce
+    - bearish_pe
+    - no_trade
+  minimum_risk_reward: 2.0

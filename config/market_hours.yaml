@@ -1,0 +1,6 @@
+market:
+  timezone: Asia/Kolkata
+  regular_session:
+    open: "09:15"
+    close: "15:30"
+  note: "Calendar and holiday validation will be implemented in the market-calendar module."

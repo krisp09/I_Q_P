@@ -1,0 +1,8 @@
+universe:
+  source: local_config
+  indices:
+    - NIFTY 50
+    - NIFTY BANK
+  fno_symbols: []
+  watchlist: []
+  note: "Populate symbols from a validated NSE source in the market-data milestone."

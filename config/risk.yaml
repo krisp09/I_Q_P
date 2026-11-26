@@ -1,0 +1,10 @@
+risk:
+  initial_capital_inr: 50000
+  risk_per_trade_pct: 1.0
+  daily_loss_limit_inr: 1000
+  max_trades_per_day: 2
+  max_open_positions: 3
+  max_capital_allocation_pct: 50.0
+  minimum_risk_reward: 2.0
+  paper_trading_only: true
+  kill_switch_enabled: false
