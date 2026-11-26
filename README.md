@@ -62,3 +62,25 @@ Never commit credentials or other secrets.
 ```bash
 pytest
 ```
+
+## Module 2 — Market Data Engine
+
+Module 2 introduces a provider contract, a deterministic simulated OHLCV provider,
+and a YAML-driven instrument-universe loader. All generated candles carry the
+`simulated` source label. They are for software development and testing only, not
+real NSE market data or evidence of trading performance.
+
+Supported simulated intervals: `1m`, `5m`, `15m`, `30m`, `1h`, `4h`, `1d`, `1w`.
+
+Run tests with `pytest -v`. Example usage:
+
+```python
+from pathlib import Path
+from quant_platform.data.universe import load_instrument_universe
+from quant_platform.data.providers import SimulatedMarketDataProvider
+
+universe = load_instrument_universe(Path("config/universe.yaml"))
+provider = SimulatedMarketDataProvider(seed=42)
+candles = provider.get_candles(universe[0], "1d", 100, start_price=25000)
+print(candles[-1])
+```
